@@ -1,0 +1,275 @@
+{
+  "category": [
+    {
+      "categoryname": "Kids ",
+      "id": "1fde"
+    },
+    {
+      "id": "222c",
+      "categoryname": "Womens"
+    },
+    {
+      "id": "e405",
+      "categoryname": "Electronics"
+    },
+    {
+      "categoryname": "Mens Product",
+      "id": "d2c0"
+    }
+  ],
+  "subcategory": [
+    {
+      "id": "27d6",
+      "subcategoryname": "Shirt"
+    },
+    {
+      "id": "9e0a",
+      "subcategoryname": "pants"
+    },
+    {
+      "id": "2c57",
+      "subcategoryname": "Saree"
+    },
+    {
+      "id": "6732",
+      "categoryid": "9e8c",
+      "subcategoryname": "Jeans"
+    },
+    {
+      "id": "e506",
+      "categoryid": "1fde",
+      "subcategoryname": "Pants"
+    },
+    {
+      "id": "6a42",
+      "categoryid": "222c",
+      "subcategoryname": "Saree"
+    },
+    {
+      "id": "bbd3",
+      "categoryid": "e405",
+      "subcategoryname": "Mobile"
+    },
+    {
+      "id": "a3b5",
+      "categoryid": "e405",
+      "subcategoryname": "Tv"
+    },
+    {
+      "id": "bd7d",
+      "categoryid": "d2c0",
+      "subcategoryname": "Joggers"
+    }
+  ],
+  "product": [
+    {
+      "id": "8b4a",
+      "categoryname": "Electronics",
+      "subcategoryname": "Mobile",
+      "photo": "https://cdn.jiostore.online/v2/jmd-asp/jdprod/wrkr/products/pictures/item/free/resize-w:450/TllX6bukoN-apple-iphone-15-128gb-yellow-493839311-i-1-1200wx1200h.jpeg",
+      "productname": "Iphone 15",
+      "oldprice": "65000",
+      "newprice": "49000",
+      "addeddate": "2025-10-06",
+      "qty": "1",
+      "descriptions": "     128 GB Internal Memory\n    15.54 cm (6.1 inch) Super Retina XDR Display, Dynamic Island\n    48 MP Main, 12 MP Ultra Wide camera\n    Next-generation portraits with Focus and Depth Control\n    12 MP Front Camera\n    A16 Bionic chip\n    MagSafe, Qi2 and Qi wireless charging\n    USB C, Crash Detection, Face ID "
+    },
+    {
+      "id": "38fa",
+      "categoryname": "Electronics",
+      "subcategoryname": "Tv",
+      "photo": "https://sony.scene7.com/is/image/sonyglobalsolutions/TVFY25_BRAVIA5_Design_2imageleft-image-lo?$originalDimensions$",
+      "productname": "Bravia x50",
+      "oldprice": "300000",
+      "newprice": "290000",
+      "addeddate": "2025-10-06",
+      "qty": "5",
+      "descriptions": "Discover the BRAVIA 5 | XR50 from Sony.Big on entertainment, easy to love\n"
+    },
+    {
+      "id": "6645",
+      "categoryname": "Kids ",
+      "subcategoryname": "Shirt",
+      "photo": "https://m.media-amazon.com/images/I/811gsOIz-5L._UY1100_.jpg",
+      "productname": "Netplay",
+      "oldprice": "2000",
+      "newprice": "1200",
+      "addeddate": "2025-10-07",
+      "qty": "3",
+      "descriptions": "Buy Boys & Kids Checkered Casual Shirt in Cotton Fabric (4 to 15 Years) (4, Black & White) from Shirts at Amazon.in. 30 days free exchange or return"
+    },
+    {
+      "id": "82e1",
+      "categoryname": "Mens Product",
+      "subcategoryname": "Jeans",
+      "photo": "https://wrogn.com/cdn/shop/files/2_c2fa054e-12c4-4e9f-9d92-c7e929e77e6a.webp?v=1758318394&width=360",
+      "productname": "Antifit Jeans ",
+      "oldprice": "1499",
+      "newprice": "1299",
+      "addeddate": "2025-10-07",
+      "qty": "12",
+      "descriptions": "Color : Blue Pattern\nSolid Brand \nFabric Pure Cotton\nAnti Fit"
+    },
+    {
+      "id": "0b2c",
+      "categoryname": "Kids ",
+      "subcategoryname": "Shirt",
+      "photo": "https://rukminim2.flixcart.com/image/612/612/xif0q/shirt/6/f/9/6-7-years-ss011-gen-alfa-original-imahe4mbhrghnmzg.jpeg?q=70",
+      "productname": "boys fit sports shirts",
+      "oldprice": "1100",
+      "newprice": "999",
+      "addeddate": "2025-10-07",
+      "qty": "5",
+      "descriptions": "Your little champ is sure to look cool in this grey printed shirt from Ruff. Tailored in cotton fabric with cutaway collar and full sleeves."
+    },
+    {
+      "id": "a1b2",
+      "categoryname": "Electronics",
+      "subcategoryname": "Laptop",
+      "photo": "data:image/webp;base64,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",
+      "productname": "HP Pavilion 15",
+      "oldprice": "75000",
+      "newprice": "69999",
+      "addeddate": "2025-10-07",
+      "qty": "4",
+      "descriptions": "Intel Core i7 12th Gen, 16GB RAM, 512GB SSD, 15.6 inch Full HD display, Windows 11 Home"
+    },
+    {
+      "id": "c3d4",
+      "categoryname": "Electronics",
+      "subcategoryname": "Headphones",
+      "photo": "data:image/webp;base64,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",
+      "productname": "Sony WH-1000XM5",
+      "oldprice": "25000",
+      "newprice": "21999",
+      "addeddate": "2025-10-07",
+      "qty": "10",
+      "descriptions": "Industry-leading noise canceling headphones with up to 30 hours battery life and touch controls"
+    },
+    {
+      "id": "e5f6",
+      "categoryname": "Home & Kitchen",
+      "subcategoryname": "Mixer Grinder",
+      "photo": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTGy2cJnZn4iCrHDJ1RWGUAwyL3eLRbV6prJ-IwQ0KUMHO7vsHVzIKqosBEj2opMZtJJXR0xDouPvrPzHVsQmAsKFpvZ1krQa5dsNW3pKzPibfsb3fJ8F2BxA",
+      "productname": "Prestige Mixer Grinder",
+      "oldprice": "4999",
+      "newprice": "3999",
+      "addeddate": "2025-10-07",
+      "qty": "7",
+      "descriptions": "750W motor, 3 stainless steel jars, compact and durable design for daily kitchen use"
+    },
+    {
+      "id": "g7h8",
+      "categoryname": "Kids",
+      "subcategoryname": "Shoes",
+      "photo": "data:image/webp;base64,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",
+      "productname": "Nike Kids Sneakers",
+      "oldprice": "2500",
+      "newprice": "1999",
+      "addeddate": "2025-10-07",
+      "qty": "15",
+      "descriptions": "Comfortable and lightweight sneakers for kids aged 5-12, durable rubber sole"
+    },
+    {
+      "id": "i9j0",
+      "categoryname": "Mens Product",
+      "subcategoryname": "T-Shirt",
+      "photo": "https://www.mematgo.com/cdn/shop/files/4-angle.jpg?v=1758802743&width=600",
+      "productname": "Polo Black T-Shirt",
+      "oldprice": "1200",
+      "newprice": "899",
+      "addeddate": "2025-10-07",
+      "qty": "20",
+      "descriptions": "100% cotton, round neck, slim fit, perfect casual wear for men"
+    },
+    {
+      "id": "k1l2",
+      "categoryname": "Mens Product",
+      "subcategoryname": "Shoes",
+      "photo": "data:image/webp;base64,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",
+      "productname": "Adidas Running Shoes",
+      "oldprice": "5500",
+      "newprice": "4499",
+      "addeddate": "2025-10-07",
+      "qty": "8",
+      "descriptions": "Lightweight running shoes with breathable mesh, perfect for daily jogging and workouts"
+    },
+    {
+      "id": "m3n4",
+      "categoryname": "Home & Kitchen",
+      "subcategoryname": "Coffee Maker",
+      "photo": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTFJm1qKrvQJejCQ9bquiBOcuXgkL3q4vURjjbk8xRScdsfEHfQcPrPd5cbsX3rfIV2ksswX_sz4-JwNLLlD_Dri7EyUKzHJug_1CWRCoyEIU2tEusbeRFNEdyMVo4osYnEH-Un1A&usqp=CAc",
+      "productname": "Nespresso Coffee Machine",
+      "oldprice": "18000",
+      "newprice": "15999",
+      "addeddate": "2025-10-07",
+      "qty": "5",
+      "descriptions": "Compact espresso machine with milk frother, easy to use and clean"
+    },
+    {
+      "id": "o5p6",
+      "categoryname": "Electronics",
+      "subcategoryname": "Smartwatch",
+      "photo": "data:image/jpeg;base64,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",
+      "productname": "Apple Watch Series 9",
+      "oldprice": "45000",
+      "newprice": "39999",
+      "addeddate": "2025-10-07",
+      "qty": "6",
+      "descriptions": "GPS + Cellular, 44mm case, blood oxygen and heart rate monitor, watchOS 10"
+    },
+    {
+      "id": "q7r8",
+      "categoryname": "Kids",
+      "subcategoryname": "Backpack",
+      "photo": "data:image/webp;base64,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",
+      "productname": "Disney Kids Backpack",
+      "oldprice": "1200",
+      "newprice": "999",
+      "addeddate": "2025-10-07",
+      "qty": "12",
+      "descriptions": "Durable, lightweight backpack with multiple compartments and Disney prints"
+    },
+    {
+      "id": "s9t0",
+      "categoryname": "Mens Product",
+      "subcategoryname": "Jeans",
+      "photo": "https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "productname": "Levi’s Slim Fit Jeans",
+      "oldprice": "2999",
+      "newprice": "2499",
+      "addeddate": "2025-10-07",
+      "qty": "10",
+      "descriptions": "Slim fit, stretchable denim fabric, ideal for casual wear"
+    }
+  ],
+  "cart": [
+    {
+      "id": "273d",
+      "categoryname": "Electronics",
+      "imgurl": "https://sony.scene7.com/is/image/sonyglobalsolutions/TVFY25_BRAVIA5_Design_2imageleft-image-lo?$originalDimensions$",
+      "photo": "https://sony.scene7.com/is/image/sonyglobalsolutions/TVFY25_BRAVIA5_Design_2imageleft-image-lo?$originalDimensions$",
+      "productname": "Bravia x50",
+      "oldprice": "300000",
+      "newprice": "290000",
+      "addeddate": "2025-10-06",
+      "qty": "5",
+      "descriptions": "Discover the BRAVIA 5 | XR50 from Sony.Big on entertainment, easy to love"
+    },
+    {
+      "id": "b058",
+      "categoryname": "Electronics",
+      "imgurl": "https://cdn.jiostore.online/v2/jmd-asp/jdprod/wrkr/products/pictures/item/free/resize-w:450/TllX6bukoN-apple-iphone-15-128gb-yellow-493839311-i-1-1200wx1200h.jpeg",
+      "photo": "https://cdn.jiostore.online/v2/jmd-asp/jdprod/wrkr/products/pictures/item/free/resize-w:450/TllX6bukoN-apple-iphone-15-128gb-yellow-493839311-i-1-1200wx1200h.jpeg",
+      "productname": "Iphone 15",
+      "oldprice": "65000",
+      "newprice": "49000",
+      "addeddate": "2025-10-06",
+      "qty": "1",
+      "descriptions": "     128 GB Internal Memory    15.54 cm (6.1 inch) Super Retina XDR Display, Dynamic Island    48 MP Main, 12 MP Ultra Wide camera    Next-generation portraits with Focus and Depth Control    12 MP Front Camera    A16 Bionic chip    MagSafe, Qi2 and Qi wireless charging    USB C, Crash Detection, Face ID "
+    }
+  ],
+  "orders": [],
+  "bills": [],
+  "contactus": []
+}
