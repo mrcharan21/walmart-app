@@ -7,16 +7,15 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           {/* Company Info */}
           <div>
-            <h3 className="text-white text-xl font-bold mb-4">TechGadgets Inc.</h3>
+            <h3 className="text-white text-xl font-bold mb-4">Walmart Inc.</h3>
             <p className="text-gray-400 leading-relaxed">
               Innovating your tech experience with the latest gadgets and accessories.
             </p>
             <p className="mt-4 text-gray-500 text-sm">
-              1234 Innovation Drive<br />
-              Bangalore, India
+              Tops Technologies, Rajkot, India
             </p>
-            <p className="mt-1 text-gray-500 text-sm">Email: support@techgadgets.com</p>
-            <p className="mt-1 text-gray-500 text-sm">Phone: +91 98765 43210</p>
+            <p className="mt-1 text-gray-500 text-sm">Email: support@walmartck.com</p>
+            <p className="mt-1 text-gray-500 text-sm">Phone: +91 9347905278</p>
           </div>
 
           {/* Navigation Links */}

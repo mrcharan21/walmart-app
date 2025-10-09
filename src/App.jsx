@@ -18,6 +18,9 @@ import DeleteCart from './Components/Users/DeleteCart'
 import Checkout from './Components/Users/Checkout'
 import PaymentSuccess from './Components/Users/PaymentSuccess'
 import PageNotFound from './PageNotFound'
+import Register from './Components/Users/Register'
+import UserLogin from './Components/Users/UserLogin'
+
 // import DeleteProduct from './Components/admin/DeleteData'
 
 export default function App() {
@@ -40,11 +43,14 @@ export default function App() {
 
           {/*users  */}
           <Route path="/" element={<UserLayout />} />
+          <Route path="/register" element={<Register />} />
+          <Route path="/login" element={<UserLogin />} />
           <Route path="/product-details/:id" element={<ProductDetails /> } />
           <Route path="/View-cart" element={<ViewCart />} />
           <Route path="/delete-cart/:id" element={<DeleteCart />} />
           <Route path="/checkout" element={<Checkout /> } />
           <Route path="/payment-success" element={<PaymentSuccess />} />
+          
 
           {/*Page Not Found */}
           <Route path="*" element={<PageNotFound /> } />

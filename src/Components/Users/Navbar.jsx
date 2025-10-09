@@ -1,24 +1,42 @@
-import React, { useState, useEffect } from 'react';
-import axios from 'axios';
-import { FaShoppingCart, FaStar, FaUser } from 'react-icons/fa';
-import { Link } from 'react-router-dom';
+import React, { useState, useEffect } from "react";
+import axios from "axios";
+import { FaShoppingCart, FaStar, FaUser, FaSignOutAlt } from "react-icons/fa";
+import { Link, useNavigate } from "react-router-dom";
+import { auth } from "../../firebaseConfig"; // 🔥 Firebase config
+import { signOut, onAuthStateChanged } from "firebase/auth";
 
 export default function Navbar() {
-//   const linkClasses = "hover:text-yellow-300 transition-all duration-300 ease-in-out font-medium p-2 rounded-lg hover:bg-blue-700/50";
-
   const [data, setData] = useState([]);
+  const [user, setUser] = useState(null);
+  const [showMenu, setShowMenu] = useState(false);
+  const navigate = useNavigate();
 
-  // Fetch cart data on component mount
+  // 🛒 Fetch cart data
   useEffect(() => {
-    axios.get(`http://localhost:5002/cart`).then((response) => {
+    axios.get("http://localhost:5002/cart").then((response) => {
       setData(response.data);
     });
-  }, []); // Only run once on mount
+  }, []);
+
+  // 👤 Listen to Firebase auth state
+  useEffect(() => {
+    const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
+      setUser(currentUser);
+    });
+    return () => unsubscribe();
+  }, []);
+
+  // 🚪 Handle Logout
+  const handleLogout = async () => {
+    await signOut(auth);
+    setUser(null);
+    navigate("/login");
+  };
 
   return (
     <nav className="bg-blue-600 text-white p-4 sticky top-0 z-50 shadow-xl transition-shadow duration-300">
       <ul className="flex items-center justify-between max-w-7xl mx-auto">
-        {/* Logo */}
+        {/* 🌟 Logo */}
         <li className="flex-shrink-0">
           <Link
             to="/"
@@ -30,7 +48,7 @@ export default function Navbar() {
           </Link>
         </li>
 
-        {/* Search Bar - visible md and above */}
+        {/* 🔍 Search Bar */}
         <li className="flex-grow mx-4 hidden md:block">
           <div className="relative">
             <input
@@ -42,18 +60,52 @@ export default function Navbar() {
           </div>
         </li>
 
-        {/* Right-side links */}
-        <li className="flex items-center space-x-4 sm:space-x-6">
-          {/* Account Link */}
-          <Link
-            to="/account"
-            className="flex items-center space-x-1 font-medium hover:text-yellow-300 transition-all duration-300 ease-in-out p-2 rounded-lg hover:bg-blue-700/50"
-          >
-            <FaUser className="text-xl transition-transform duration-300 group-hover:rotate-12" />
-            <span className="hidden sm:inline">Account</span>
-          </Link>
+        {/* 👤 User & Cart */}
+        <li className="flex items-center space-x-4 sm:space-x-6 relative">
+          {/* ✅ Account Section */}
+          {user ? (
+            <div className="relative">
+              <button
+                onClick={() => setShowMenu((prev) => !prev)}
+                className="flex items-center space-x-1 font-medium hover:text-yellow-300 transition-all duration-300 ease-in-out p-2 rounded-lg hover:bg-blue-700/50"
+              >
+                <FaUser className="text-xl" />
+                <span className="hidden sm:inline">
+                  {user.displayName
+                    ? user.displayName
+                    : user.email.split("@")[0]}
+                </span>
+              </button>
 
-          {/* Cart Link with count badge */}
+              {/* Dropdown menu */}
+              {showMenu && (
+                <div className="absolute right-0 mt-2 bg-white text-black rounded-xl shadow-lg w-44 overflow-hidden border border-gray-200">
+                  <div className="px-4 py-2 text-sm font-medium border-b border-gray-200">
+                    {user.displayName
+                      ? user.displayName
+                      : user.email.split("@")[0]}
+                  </div>
+
+                  <button
+                    onClick={handleLogout}
+                    className="flex items-center gap-2 w-full text-left px-4 py-2 hover:bg-red-100 text-red-600 font-semibold transition-colors duration-200"
+                  >
+                    <FaSignOutAlt /> Logout
+                  </button>
+                </div>
+              )}
+            </div>
+          ) : (
+            <Link
+              to="/login"
+              className="flex items-center space-x-1 font-medium hover:text-yellow-300 transition-all duration-300 ease-in-out p-2 rounded-lg hover:bg-blue-700/50"
+            >
+              <FaUser className="text-xl" />
+              <span className="hidden sm:inline">Login</span>
+            </Link>
+          )}
+
+          {/* 🛒 Cart Link */}
           <Link
             to="/view-cart"
             className="flex items-center space-x-1 font-medium hover:text-yellow-300 transition-all duration-300 ease-in-out p-2 rounded-lg hover:bg-blue-700/50 relative"
